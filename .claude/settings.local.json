@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --use-npm)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(mkdir -p \"E:\\\\Progamming\\\\PROYEK 2026\\\\almadina-site\\\\src\\\\app\")",
+      "Bash(mkdir -p \"E:\\\\Progamming\\\\PROYEK 2026\\\\almadina-site\\\\src\\\\components\")",
+      "Bash(mkdir -p \"E:\\\\Progamming\\\\PROYEK 2026\\\\almadina-site\\\\public\\\\images\")",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(npm uninstall:*)",
+      "Bash(timeout 10 npm run dev)"
+    ]
+  }
+}
