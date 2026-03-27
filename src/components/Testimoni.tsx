@@ -1,4 +1,7 @@
-import { ChevronLeft, ChevronRight, Star, Quote } from 'lucide-react'
+'use client'
+
+import { useState, useEffect } from 'react'
+import { ChevronLeft, ChevronRight, Star } from 'lucide-react'
 
 const testimonials = [
   {
@@ -34,7 +37,7 @@ const testimonials = [
     name: 'Hj. Siti Aminah',
     role: 'Wali Santri',
     photo: 'https://images.unsplash.com/photo-1544005313-3?w=150&q=80',
-    quote: 'Memilih Ponpes Al-Madina adalah keputusan terba kami kami. Mereka santri yang sholeh dan berakhlakulian. Sehat dan rapi, dan fasilitasnya sangat mendukung. psae Aami!",
+    quote: 'Memilih Ponpes Al-Madina adalah keputusan terbaik kami. Anak kami menjadi santri yang sholeh dan berakhlak mulia. Lingkungan sehat dan rapi, fasilitasnya sangat mendukung.',
     },
 ]
 

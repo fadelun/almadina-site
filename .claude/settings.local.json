@@ -9,7 +9,15 @@
       "Bash(mkdir -p \"E:\\\\Progamming\\\\PROYEK 2026\\\\almadina-site\\\\public\\\\images\")",
       "Bash(curl -s http://localhost:3000)",
       "Bash(npm uninstall:*)",
-      "Bash(timeout 10 npm run dev)"
+      "Bash(timeout 10 npm run dev)",
+      "Bash(npm run:*)",
+      "Bash(for f:*)",
+      "Bash(do echo:*)",
+      "Read(//e/Progamming/PROYEK 2026/almadina-site/**)",
+      "Bash(done)"
     ]
+  },
+  "enabledPlugins": {
+    "context7@claude-plugins-official": true
   }
 }
