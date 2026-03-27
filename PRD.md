@@ -43,7 +43,7 @@ _Gabungan Ringkas - Siap Eksekusi_
 | **Program**   | 4 Cards: Tahfidz, Formal, Ma'had Aly, Ekstrakurikuler         | 🔴 High   |
 | **Fasilitas** | Gallery Grid 6-8 foto + Lightbox                              | 🟡 Medium |
 | **Testimoni** | 3-5 Cards: Santri/Wali/Alumni + Foto                          | 🟡 Medium |
-| **Kontak**    | Alamat, Maps Embed, WA Button, Form Pendaftaran               | 🔴 High   |
+| **Kontak**    | Alamat, Maps Embed, WA Button                                 | 🔴 High   |
 | **Footer**    | Copyright, Sosmed Links, Quick Links                          | 🟢 Low    |
 
 ---
@@ -105,7 +105,6 @@ _Gabungan Ringkas - Siap Eksekusi_
 | ------------------------- | -------------------------------------------------------------- | ----------- |
 | 📱 **Floating WA Button** | Fixed bottom-right, link `wa.me/6282174464100`                 | ✅ Wajib    |
 | 🗺️ **Google Maps Embed**  | Responsive iframe dari link maps yang diberikan                | ✅ Wajib    |
-| 📝 **Form Pendaftaran**   | Nama, Asal Sekolah, No WA, Email, Program → Submit ke WA/Email | ✅ Wajib    |
 | 🖼️ **Gallery Lightbox**   | Click image → modal fullscreen, swipe support mobile           | 🔄 Optional |
 | ⚡ **Smooth Scroll**      | Anchor links + active navbar state                             | ✅ Wajib    |
 | 🍔 **Mobile Menu**        | Hamburger toggle, slide/fade animation                         | ✅ Wajib    |
